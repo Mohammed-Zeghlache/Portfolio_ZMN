@@ -20,8 +20,32 @@ export const projects = [
     featured: true,
     // flag: 'FLAGSHIP PROJECT' it css is .project-winner::before 
   },
+    id: 2,
+  title: 'Maktabat eTalib — Algerian Academic Book Marketplace',
+  description: `A full-stack PERN platform built for Algerian university students to buy, sell,
+    exchange, donate, or give away academic books. Students can discover books by university,
+    major, and academic year, publish listings, manage their profiles, save favorites, and
+    connect with other students in Arabic or English.
+
+    The platform also includes JWT authentication, role-based access, an admin dashboard,
+    dark mode, and RTL support.`,
+  image: '/Maktaba.png',
+  tags: [
+    '🇩🇿 ALGERIA · ACADEMIC MARKETPLACE',
+    'React',
+    'Node.js',
+    'Express',
+    'PostgreSQL',
+    'JWT',
+    'Admin Dashboard'
+  ],
+  role: 'Solo Full-Stack Developer — Designed and developed the complete PERN application, including the database architecture, REST APIs, authentication, book marketplace, advanced search and filtering, user profiles, wishlist, admin dashboard, and responsive multilingual interface.',
+  github: 'YOUR_GITHUB_LINK',
+  demo: 'https://maktabat-etalib.netlify.app/',
+  featured: true,
+},
   {
-      id: 2,
+      id: 3,
     title: 'SafeCity — AI-Powered Public Safety Platform',
     description: `An intelligent platform developed during the Hogwarts Hackathon to simplify public incident
       reporting. Users can report accidents, crimes, or emergencies through an AI chatbot that
@@ -35,7 +59,7 @@ export const projects = [
     featured: true
   },
   {
-    id: 3,
+    id: 4,
     title: 'Galaxy Explorer — Interactive Space Experience',
     description: `An interactive frontend experience that lets users explore the Moon, planets, and the galaxy
       using webcam-based hand gestures. Navigate and interact with immersive 3D objects through
@@ -48,7 +72,7 @@ export const projects = [
   },
   {
 
-     id: 4,
+     id: 5,
     title: 'GPT-3 Platform — MERN Web Application',
     description: `My first full-stack MERN project, developed as my graduation project at BrainerX.
       A modern web application introducing GPT-3, featuring secure user authentication,
@@ -62,7 +86,7 @@ export const projects = [
     featured: true
   },
   {
-    id: 5,
+    id: 6,
     title: 'MediCare — Clinic Management System',
     description: `A React-based clinic management system connecting receptionists and doctors through real-time
       dashboards. Patients are registered at reception, added to the doctor's queue, and receive
@@ -76,7 +100,7 @@ export const projects = [
     featured: true
   },
   {
-    id: 6,
+    id: 7,
     title: 'FurniStore — MERN E-Commerce Platform',
     description: `My second full-stack MERN graduation project at BrainerX. A modern e-commerce platform for
       furniture, sofas, bikes, and home products featuring secure authentication, product browsing,
@@ -90,7 +114,6 @@ export const projects = [
   }
 ];
 
-// ✅ EXPORTS
 export const stack = ['React.js', 'Node.js', 'Express.js', 'PostgreSQL', 'JavaScript', 'HTML5', 'CSS3', 'Git & GitHub', 'REST APIs', 'JWT Auth', 'MongoDB', 'MySQL', 'AI Integration', 'Docker'];
 
 export const marqueeItems = ['React.js', 'Node.js', 'Express.js', 'PostgreSQL', 'MongoDB', 'JavaScript', 'REST APIs', 'JWT Authentication', 'Git', 'GitHub', 'Docker', 'AI', 'Responsive Design', 'Problem Solving'];
