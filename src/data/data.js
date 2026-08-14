@@ -20,7 +20,8 @@ export const projects = [
     featured: true,
     // flag: 'FLAGSHIP PROJECT' it css is .project-winner::before 
   },
-    id: 2,
+{
+  id: 2,
   title: 'Maktabat eTalib — Algerian Academic Book Marketplace',
   description: `A full-stack PERN platform built for Algerian university students to buy, sell,
     exchange, donate, or give away academic books. Students can discover books by university,
