@@ -154,15 +154,19 @@ export const timeline = [
 ];
 
 export const certifications = [
-  { issuer: 'Hogwarts Hack Event 2026', name: '1st Place Winner', tag: 'Achievement' },
-  { issuer: 'Project Zero Hackathon 2026', name: 'Participant', tag: 'Hackathon' },
-  { issuer: 'BrainerX School', name: 'Full-Stack Web Development', tag: 'Professional' },
-  { issuer: 'BrainerX School', name: 'Introduction to Computer Science', tag: 'Professional' },
-  { issuer: 'Busuu', name: 'English Language • A1 Certificate 2024', tag: 'Language' },
-  { issuer: 'Busuu', name: 'French Language • A2 Certificate 2024', tag: 'Language' },
-  { issuer: 'Embassy Education School', name: 'English Language • A2 Certificate 2024', tag: 'Language' },
-  { issuer: 'CSE Club', name: 'Python Workshop Certificate 2026', tag: 'Workshop' },
-  { issuer: 'CSE Club', name: 'Data Science Workshop Certificate 2025', tag: 'Workshop' }
+ { issuer: 'Hogwarts Hack Event', name: '1st Place — Hackathon Winner • 2026', tag: 'Achievement' },
+{ issuer: 'Project Zero Hackathon', name: 'Hackathon Participant • 2026', tag: 'Hackathon' },
+
+{ issuer: 'BrainerX School', name: 'Full-Stack Web Development', tag: 'Professional' },
+{ issuer: 'BrainerX School', name: 'Introduction to Computer Science', tag: 'Professional' },
+
+{ issuer: 'Busuu', name: 'English Language — A1 • 2024', tag: 'Language' },
+{ issuer: 'Busuu', name: 'French Language — A2 • 2024', tag: 'Language' },
+{ issuer: 'Embassy Education School', name: 'English Language — A2 • 2024', tag: 'Language' },
+
+{ issuer: 'CSE Club', name: 'Python Programming Workshop • 2026', tag: 'Workshop' },
+{ issuer: 'CSE Club', name: 'Data Science Workshop • 2025', tag: 'Workshop' },
+{ issuer: 'Open Minds Club', name: 'AI & Machine Learning Summer School • 2026', tag: 'Summer School' }
 ];
 
 export const contact = {
