@@ -41,7 +41,7 @@ export const projects = [
     'Admin Dashboard'
   ],
   role: 'Solo Full-Stack Developer — Designed and developed the complete PERN application, including the database architecture, REST APIs, authentication, book marketplace, advanced search and filtering, user profiles, wishlist, admin dashboard, and responsive multilingual interface.',
-  github: 'YOUR_GITHUB_LINK',
+  github: 'https://github.com/Mohammed-Zeghlache/Maktaba_Front',
   demo: 'https://maktabat-etalib.netlify.app/',
   featured: true,
 },
